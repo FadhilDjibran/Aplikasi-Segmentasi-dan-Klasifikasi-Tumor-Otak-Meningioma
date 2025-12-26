@@ -1,0 +1,11 @@
+# Mengabaikan file jpg dan png (huruf kecil)
+*.jpg
+*.png
+
+# Mengabaikan file jpeg (variasi umum)
+*.jpeg
+
+# Mengabaikan variasi huruf besar (opsional, jika diperlukan)
+*.JPG
+*.PNG
+*.JPEG
